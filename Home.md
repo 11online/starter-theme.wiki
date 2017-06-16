@@ -8,6 +8,10 @@ Here is the documentation for different aspects of using this theme. Please cont
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Inline-Header-Image-and-Menu'>Inline Header Image and Menu</a>
 
+## Customizer
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Adding-Custom-Images-to-the-Customizer'>Adding Custom Images to the Customizer</a>
+
 ## Footer
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Change-the-Footer-Text'>Change the Footer Text</a>

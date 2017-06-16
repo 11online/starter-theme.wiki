@@ -1,5 +1,3 @@
-# Adding Customizer Sections
-
 Go to lib/customize.php and add a snippet like the following:
 
 ```

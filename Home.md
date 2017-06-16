@@ -2,6 +2,14 @@
 
 Here is the documentation for different aspects of using this theme. Please contribute!
 
+## Gulp
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Gulp-Tasks'>Gulp Tasks</a>
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Setting-up-Gulp-Deploy-for-OSX'>Gulp Deploy for OSX</a>
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Setting-up-Gulp-Deploy-for-Windows'>Gulp Deploy for Windows</a>
+
 ## Header Area
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Custom-Header'>Using the Custom Header (Logo)</a>
@@ -15,14 +23,6 @@ Here is the documentation for different aspects of using this theme. Please cont
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Adding-Custom-Images-to-the-Customizer'>Adding Custom Images to the Customizer</a>
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Adding-Customizer-Sections'>Adding Customizer Sections</a>
-
-## Gulp
-
-<a href='https://github.com/ericdebelak/starter-theme/wiki/Gulp-Tasks'>Gulp Tasks</a>
-
-<a href='https://github.com/ericdebelak/starter-theme/wiki/Setting-up-Gulp-Deploy-for-OSX'>Gulp Deploy for OSX</a>
-
-<a href='https://github.com/ericdebelak/starter-theme/wiki/Setting-up-Gulp-Deploy-for-Windows'>Gulp Deploy for Windows</a>
 
 ## Footer
 

@@ -1,5 +1,3 @@
-# Using the Responsive Menu with Multiple Menus
-
 By default, the mobile menu will work on any menu, no matter where on the page it is. This is to make it easy to use if you only have one menu because it will just work.
 
 If you have multiple menus, for instance a primary menu and a menu in header right, the script will then show two mobile menu hamburger icons. If you don't want this, go to js/responsive-menu.js and change this line:

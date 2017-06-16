@@ -1,5 +1,3 @@
-# Inline Header Image and Menu
-
 If you want your site to use a logo (header image) in the upper left and have the menu be directly to the right, you can do so using the following steps:
 
 1. Create a menu in Appearance -> Menu

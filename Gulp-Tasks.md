@@ -1,4 +1,3 @@
-# Gulp Tasks
 ### 1) gulp sass
 Compiles the css
 ### 2) gulp serve

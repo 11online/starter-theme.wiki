@@ -16,6 +16,14 @@ Here is the documentation for different aspects of using this theme. Please cont
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Adding-Customizer-Sections'>Adding Customizer Sections</a>
 
+## Gulp
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Gulp-Tasks'>Gulp Tasks</a>
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Setting-up-Gulp-Deploy-for-OSX'>Gulp Deploy for OSX</a>
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Setting-up-Gulp-Deploy-for-Windows'>Gulp Deploy for Windows</a>
+
 ## Footer
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Change-the-Footer-Text'>Change the Footer Text</a>

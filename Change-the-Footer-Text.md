@@ -1,5 +1,3 @@
-# Change the Footer Text
-
 The footer text is changed in functions.php in the following snippet:
 
 ```

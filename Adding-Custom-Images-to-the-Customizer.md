@@ -1,5 +1,3 @@
-# Adding Custom Images to the Customizer
-
 Open lib/customize.php and add a snippet like the one below:
 
 ```

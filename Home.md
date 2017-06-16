@@ -8,6 +8,8 @@ Here is the documentation for different aspects of using this theme. Please cont
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Inline-Header-Image-and-Menu'>Inline Header Image and Menu</a>
 
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Using-the-Responsive-Menu-with-Multiple-Menus'>Using the Responsive Menu with Multiple Menus</a>
+
 ## Customizer
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Adding-Custom-Images-to-the-Customizer'>Adding Custom Images to the Customizer</a>

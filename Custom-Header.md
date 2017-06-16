@@ -1,5 +1,3 @@
-# Custom Header
-
 ## Adding an Image
 
 Go to Appearance -> Customize -> Header Image and add the image

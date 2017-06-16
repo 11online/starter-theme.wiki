@@ -5,3 +5,5 @@ Here is the documentation for different aspects of using this theme. Please cont
 ## Header Area
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Custom-Header'>Using the Custom Header</a>
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Inline-Header-Image-and-Menu'>Inline Header Image and Menu</a>

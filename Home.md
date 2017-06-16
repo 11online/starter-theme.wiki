@@ -11,3 +11,5 @@ Here is the documentation for different aspects of using this theme. Please cont
 ## Footer
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Change-the-Footer-Text'>Change the Footer Text</a>
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Changing-Footer-Columns'>Changing Footer Columns</a>

@@ -1,5 +1,3 @@
-# Changing Footer Columns
-
 You can change the number of footer widgets in functions.php in the following snippet:
 
 ```

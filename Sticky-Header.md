@@ -12,7 +12,7 @@ To change the styling, all the sticky styles are in /sass-partials/_site-header.
 .site-header
   transition: all 1s ease-in-out
   z-index: 0
-  top: -160px
+  top: -$headerHeight
   left: 0
   width: 100%
   &.sticky
@@ -22,18 +22,19 @@ To change the styling, all the sticky styles are in /sass-partials/_site-header.
     left: 0
     width: 100%
 ```
+The header height is set in style.sass.
 
 This code on non-sticky is what makes the animation work when the sticky class is added:
 
 ```
   transition: all 1s ease-in-out
   z-index: 0
-  top: -160px
+  top: -$headerHeight
 ```
 
 The body also has an offset for smooth scrolling. If you change the height or the header, you'll also want to change this:
 
 ```
 body.sticky
-  margin-top: 160px
+  margin-top: $headerHeight
 ```

@@ -34,7 +34,6 @@ This code on non-sticky is what makes the animation work when the sticky class i
 The body also has an offset for smooth scrolling. If you change the height or the header, you'll also want to change this:
 
 ```
-
 body.sticky
   margin-top: 160px
 ```

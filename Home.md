@@ -2,6 +2,10 @@
 
 Here is the documentation for different aspects of using this theme. Please contribute!
 
+## Test Content
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Importing-Test-Content'>Importing Test Content</a>
+
 ## Gulp
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Gulp-Tasks'>Gulp Tasks</a>

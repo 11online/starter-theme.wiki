@@ -2,6 +2,10 @@
 
 Here is the documentation for different aspects of using this theme. Please contribute!
 
+## Configuration
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Theme-Name'>Theme Name</a>
+
 ## Test Content
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Importing-Test-Content'>Importing Test Content</a>

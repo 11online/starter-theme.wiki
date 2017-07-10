@@ -6,6 +6,8 @@ Here is the documentation for different aspects of using this theme. Please cont
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Theme-Name'>Theme Name</a>
 
+<a href='https://github.com/ericdebelak/starter-theme/wiki/config.json'>config.json</a>
+
 ## Test Content
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Importing-Test-Content'>Importing Test Content</a>

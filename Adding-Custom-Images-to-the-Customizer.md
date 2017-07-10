@@ -1,3 +1,5 @@
+You may need to add new custom images to the theme. These could be for more homepage sections with background images or a special sidebar widget with an image. It is easy to add these sections following the steps below.
+
 Open lib/customize.php and add a snippet like the one below:
 
 ```

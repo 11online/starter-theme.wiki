@@ -1,6 +1,6 @@
 If you need custom metaboxes in your theme, follow these steps:
 
-1. Download the code <a href='https://github.com/CMB2/CMB2' target="_blank">here</a>.
+1. Download the code <a href='https://github.com/CMB2/CMB2' target='_blank'>here</a>.
 
 2. Create a cmb2 directory in the theme's root directory and place the cmb2 code there. A proper structure would look this this:
 ```
@@ -84,4 +84,4 @@ function cmb2_sample_metaboxes() {
 }
 ```
 
-View the <a href='https://github.com/CMB2/CMB2/wiki' target="_blank">full CMB2 documentation here</a>.
+View the <a href='https://github.com/CMB2/CMB2/wiki' target='_blank'>full CMB2 documentation here</a>.

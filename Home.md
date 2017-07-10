@@ -56,4 +56,4 @@ Here is the documentation for different aspects of using this theme. Please cont
 
 ### Still need more?
 
-Can't find what you are looking for here? Then try the <a href='https://my.studiopress.com/documentation/snippets/'>Studio Press documentation</a> or some of <a href='https://gist.github.com/ericdebelak'>my gists</a>.
+Can't find what you are looking for here? Then try the <a href='https://my.studiopress.com/documentation/snippets/'>Studio Press documentation</a>, the [WordPress theme developer handbook](https://developer.wordpress.org/themes/getting-started/) or some of <a href='https://gist.github.com/ericdebelak'>my gists</a>.

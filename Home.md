@@ -10,6 +10,8 @@ Here is the documentation for different aspects of using this theme. Please cont
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Theme-Screenshot-and-Favicon'>Theme Screenshot and Favicon</a>
 
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Using-CMB2-for-Custom-Metaboxes'>Using CMB2 for Custom Metaboxes</a>
+
 ## Test Content
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Importing-Test-Content'>Importing Test Content</a>

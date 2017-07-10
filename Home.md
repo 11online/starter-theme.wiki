@@ -38,6 +38,10 @@ Here is the documentation for different aspects of using this theme. Please cont
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Adding-Customizer-Sections'>Adding Customizer Sections</a>
 
+## Single Posts
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Hero-Image-from-Featured-Image'>Hero Image from Featured Image</a>
+
 ## Footer
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Change-the-Footer-Text'>Change the Footer Text</a>

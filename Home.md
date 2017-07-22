@@ -28,6 +28,8 @@ Here is the documentation for different aspects of using this theme. Please cont
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Adding-Widget-Areas-to-the-Home-Page'>Adding Widget Areas to the Home Page</a>
 
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Modifying-the-Home-Page-Widget-Markup'>Modifying the Home Page Widget Markup</a>
+
 ## Header Area
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Custom-Header-Image-(Logo)'>Using the Custom Header (Logo)</a>

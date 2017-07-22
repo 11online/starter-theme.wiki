@@ -30,6 +30,8 @@ Here is the documentation for different aspects of using this theme. Please cont
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Modifying-the-Home-Page-Widget-Markup'>Modifying the Home Page Widget Markup</a>
 
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Home-Page-Specific-Styling'>Home Page Specific Styling</a>
+
 ## Header Area
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Custom-Header-Image-(Logo)'>Using the Custom Header (Logo)</a>

@@ -24,6 +24,10 @@ Here is the documentation for different aspects of using this theme. Please cont
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Setting-up-Gulp-Deploy-for-Windows'>Gulp Deploy for Windows</a>
 
+## Home Page
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Adding-Widget-Areas-to-the-Home-Page'>Adding Widget Areas to the Home Page</a>
+
 ## Header Area
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Custom-Header-Image-(Logo)'>Using the Custom Header (Logo)</a>

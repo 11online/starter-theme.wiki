@@ -60,7 +60,7 @@ Here is the documentation for different aspects of using this theme. Please cont
 
 ## CSS Helper Classes
 
-<a href='https://github.com/ericdebelak/starter-theme/wiki/Checkerboard-CSS-helper-classes'>Checkerboard CSS helper classes</div>
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Checkerboard-CSS-helper-classes'>Checkerboard CSS</div>
 
 ## Custom Post Types
 

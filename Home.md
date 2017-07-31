@@ -58,6 +58,10 @@ Here is the documentation for different aspects of using this theme. Please cont
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Changing-Footer-Columns'>Changing Footer Columns</a>
 
+## CSS Helper Classes
+
+<a href='https://github.com/ericdebelak/starter-theme/wiki/Checkerboard-CSS-helper-classes'>Checkerboard CSS helper classes</div>
+
 ## Custom Post Types
 
 <a href='https://github.com/ericdebelak/starter-theme/wiki/Adding-Custom-Post-Types'>Adding Custom Post Types</a>
